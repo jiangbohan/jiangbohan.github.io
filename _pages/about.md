@@ -21,7 +21,7 @@ I am particularly interested in understanding and mitigating online harms, such 
 * **Public Health:** Studying the impact of online activities on offline health-related outcomes; Pandemic dynamics; Multimodal and multilingual public health data collection and analysis.
 
 # 📰 Recent News and Activities
-
+* **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**! [#1. Measuring and Detecting Harmful AI sycophancy (Preprint)](https://arxiv.org/pdf/2608.05624). #2 will be available soon!
 * **2026.11:** 🎉 Our paper on **"LLM for Chaotic Time Series Forecasting"** is accepted to **WSDM 2027 Main Track**! [preprint](https://arxiv.org/pdf/2608.29579)
 * **2026.11:** 🎉 Our tutorial on **"LLM-assisted Social Computing: Foundations, Methods, and Challenges"** is accepted to **WSDM 2027**! See you in Hong Kong! [link](https://www.wsdm-conference.org/2027/accepted-tutorials.html#tutorial-3)
 * **2026.10:** 🎉 Our tutorial on **"Data Evolution: Continuous Feedback for Recursive Self-Improving AI"** is accepted to **IEEE BigData 2026**! See you in Phoenix! [link](https://bigdataieee.org/BigData2026/program/tutorials/)
