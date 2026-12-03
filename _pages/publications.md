@@ -138,9 +138,17 @@ author_profile: true
 
 **Under Submission / Preprint**
 
-* [Measuring and Detecting Harmful AI Sycophancy](https://arxiv.org/pdf/2608.05624)  
-  **Bohan Jiang**\*, Dawei Li\*, Yasin Silva, Huan Liu  
+* [The Customer Never Sees the Goal: Measuring and Detecting Vulnerability-Targeted Manipulation in LLM Assistants](https://arxiv.org/pdf/2611.02689)  
+  **Bohan Jiang**, Dawei Li, Yasin Silva, Huan Liu  
   *Under Submission*
+
+* Research Migration: Field Transition and Evolving Research Trajectories Across 35 Years of arXiv  
+  Hugh Amshen, **Bohan Jiang**, Huan Liu  
+  *Under Submission*
+
+* Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective  
+  Chengshuai Zhao, Fan Zhang, Dawei Li, **Bohan Jiang**, Pingchuan Ma, Zhiyuan Yu, Zhen Tan, Huan Liu  
+  *Under Submission* 
 
 * [TextCloak: Thwarting Unauthorized LLM Exploitation via RL-Driven Unlearnable Text](https://arxiv.org/pdf/2607.28862)  
   Chengshuai Zhao\*, Pingchuan Ma\*, Dawei Li, **Bohan Jiang**, Zhiyuan Yu, Zhen Tan, Huan Liu  
@@ -154,20 +162,12 @@ author_profile: true
   Pingchuan Ma, Chengshuai Zhao, Utkarsh Byahut, **Bohan Jiang**, Saketh Vishnubhatla, Ujun Jeong, Adrienne Raglin, Andre Harrison, Huan Liu  
   *Under Submission*
 
-* Evaluating and Aligning LLM-generated Explanations of Scientific Concepts  
-  **Bohan Jiang**, Dawei Li, Zhen Tan, Chengshuai Zhao, Huan Liu  
-  *Under Submission*
-
 * The Emergence of Causal Curiosity from Existing Causal Belief Networks  
   Zhuoyu Shi, Xintong Jiang, **Bohan Jiang**, Fred Morstatter  
   *Under Submission*
 
 * Faithful Chains: Enforcing Temporal Consistency in Chain-of-Thought Reasoning via Bellman Regularization  
   Zhuoxuan Zhang, Zhen Tan, Dawei Li, **Bohan Jiang**, Song Wang, Huan Liu, Tianlong Chen  
-  *Under Submission*
-
-* [Large Language Models for Data Science: A Survey](https://www.researchgate.net/profile/Song_Wang84/publication/392594876_Large_Language_Models_for_Data_Science_A_Survey/links/6849ecfdd0be921dfef6ed18/Large-Language-Models-for-Data-Science-A-Survey.pdf)  
-  Song Wang, Zhen Tan, Zihan Chen, Dawei Li, Yaochen Zhu, **Bohan Jiang**, Yinhan He, Chengshuai Zhao, Zhenyu Lei, Paras Sheth, Lichi Li, Lo Pang-Yun Ting, Jundong Li, Huan Liu  
   *Under Submission*
 
 * [Who's Your Judge? On the Detectability of LLM-Generated Judgments](https://arxiv.org/pdf/2509.25154)  
