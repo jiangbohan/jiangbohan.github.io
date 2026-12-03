@@ -14,6 +14,31 @@ author_profile: true
 (* indicates equal contributions)
 
 **Conference & Journal Papers**
+
+* [Measuring and Detecting Harmful AI Sycophancy](https://arxiv.org/pdf/2608.05624)  
+  **Bohan Jiang**\*, Dawei Li\*, Yasin Silva, Huan Liu  
+  *The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track*
+
+* On Evaluating and Improving LLM-generated Scientific Concept Explanations  
+  **Bohan Jiang**, Dawei Li, Chengshuai Zhao, Zhen Tan, Huan Liu  
+  *The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track*
+
+* [What Social Media Teaches Us About Accumulative AI Risks](https://arxiv.org/pdf/2610.24006)  
+  Dawei Li, **Bohan Jiang**, Huan Liu  
+  *The 8th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (IEEE TPS 2026)*
+
+* Beyond Existential Risk: Understanding Present Harms of AI Sycophancy, Manipulation, and Privacy Loss  
+  **Bohan Jiang**\*, Dawei Li\*, Huan Liu  
+  *Accepted for publication in the December 2026 issue of SIGKDD Explorations*
+
+* [Large Language Models for Data Science: A Survey](https://www.researchgate.net/profile/Song_Wang84/publication/392594876_Large_Language_Models_for_Data_Science_A_Survey/links/6849ecfdd0be921dfef6ed18/Large-Language-Models-for-Data-Science-A-Survey.pdf)  
+  Song Wang, Zhen Tan, Zihan Chen, Dawei Li, Yaochen Zhu, **Bohan Jiang**, Yinhan He, Chengshuai Zhao, Zhenyu Lei, Paras Sheth, Lichi Li, Lo Pang-Yun Ting, Jundong Li, Huan Liu  
+  *Accepted for publication in the December 2026 issue of SIGKDD Explorations*
+
+* [Predicting the Unpredictable: LLM-powered Long-term Chaotic Time Series Forecasting under Short-term Observations](https://arxiv.org/pdf/2608.29579)  
+  Yuhang Yao, **Bohan Jiang**  
+  *The 20th ACM International Conference on Web Search and Data Mining (WSDM 2027), Main Track*
+
 * [On the Role of Anticausal Direction in LLM-based Data Synthesis](https://dl.acm.org/doi/pdf/10.1145/3770855.3817910)  
   **Bohan Jiang**, Pingchuan Ma, Zhen Tan, Zhuoyu Shi, Fred Morstatter, Adrienne Raglin, Huan Liu  
   *The 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026), Research Track*
