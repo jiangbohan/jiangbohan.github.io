@@ -23,10 +23,14 @@ I am particularly interested in understanding and mitigating online harms (disin
 # 📰 Recent News and Activities
 * **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**!
     * "Measuring and Detecting Harmful AI sycophancy" [(Preprint)](https://arxiv.org/pdf/2608.05624), [CACM news](https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/).
-    * "On Evaluating and Improving LLM-generated Scientific Concept Explanations" (will be available soon)
+    * "On Evaluating and Improving LLM-generated Scientific Concept Explanations" (will be available soon).
+* **2026.12:** 🎉 Two papers have been accepted to **SIGKDD Explorations, December 2026 issue**!
+    * "Beyond Existential Risk: Understanding Present Harms of AI Sycophancy, Manipulation, and Privacy Loss" (will be available soon).
+    * "Large Language Models for Data Science: A Survey" [preprint](https://www.researchgate.net/profile/Song_Wang84/publication/392594876_Large_Language_Models_for_Data_Science_A_Survey/links/6849ecfdd0be921dfef6ed18/Large-Language-Models-for-Data-Science-A-Survey.pdf)
 * **2026.11:** 🎉 Our paper on "LLMs for Chaotic Time Series Forecasting" is accepted to **WSDM 2027 Main Track**! [preprint](https://arxiv.org/pdf/2608.29579)
-* **2026.11:** 🎉 Our tutorial on **"LLM-assisted Social Computing: Foundations, Methods, and Challenges"** is accepted to **WSDM 2027**! See you in Hong Kong! [link](https://www.wsdm-conference.org/2027/accepted-tutorials.html#tutorial-3)
-* **2026.10:** 🎉 Our tutorial on **"Data Evolution: Continuous Feedback for Recursive Self-Improving AI"** is accepted to **IEEE BigData 2026**! See you in Phoenix! [link](https://bigdataieee.org/BigData2026/program/tutorials/)
+* **2026.11:** 📖 Our **tutorial** on "LLM-assisted Social Computing: Foundations, Methods, and Challenges" is accepted to **WSDM 2027**! See you in Hong Kong! [link](https://www.wsdm-conference.org/2027/accepted-tutorials.html#tutorial-3)
+* **2026.10:** 📖 Our **tutorial** on "Data Evolution: Continuous Feedback for Recursive Self-Improving AI" is accepted to **IEEE BigData 2026**! See you in Phoenix! [link](https://bigdataieee.org/BigData2026/program/tutorials/)
+* **2026.10:** 🎉 Our paper on "What Social Media Teaches Us About Accumulative AI Risks" is accepted to **IEEE TPS 2026**! [preprint](https://tps.ieee-cs.org/2026/)
 * **2026.09:** 🎓 Successfully defended my **Ph.D. dissertation**, "Learning with Asymmetry: An Evolving Challenge in Human-AI Information Ecosystems"
 * **2026.08:** 👨‍🏫 Invited Speaker and Guest Lecturer at **CSE 472: Social Media Mining (2026 Fall)**, ASU. [link](https://faculty.engineering.asu.edu/huanliu/courses)
 * **2026.08:** 👨‍🏫 Invited Talk at **NSF APPEX Center**, Summer Research Symposium. "An agentic AI system for discovering novel research hypotheses" [news](https://appex.org/news/)
