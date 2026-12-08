@@ -8,9 +8,9 @@ redirect_from:
 ---
 
 # 😄 Hello!
-I am a Ph.D. candidate in Computer Science at [Arizona State University (ASU)](https://www.asu.edu/), advised by [Prof. Huan Liu](https://faculty.engineering.asu.edu/huanliu/). My research lies at the intersection of data mining, computational social science, AI, and NLP.
+I am a Postdoctoral Research Scholar in [US NSF Center for Analysis and Prediction of Pandemic Expansion (APPEX)](https://appex.org/), supervised by [Dr. K. Selcuk Candan](https://kscandan.site/) and [Dr. Nina H. Fefferman](https://feffermanlab.org/fefferman.html). I received my PhD in Computer Science from Arizona State University, advised by [Regents Professor Huan Liu](https://faculty.engineering.asu.edu/huanliu/). My research focuses on data mining, computational social science, AI, NLP, and public health.
 
-I am particularly interested in understanding and mitigating online harms, such as disinformation, echo chambers, and conspiracies, and in leveraging and evaluating AI models for the benefit of science, public health, and well-being. I also work closely with and am advised by [Prof. Kristina Lerman](https://lermanlab.github.io/) and [Prof. H. Russell Bernard](https://hrussellbernard.com/).
+I am particularly interested in understanding and mitigating online harms (disinformation, echo chambers, conspiracies, etc.), and in leveraging and evaluating AI models for science, public health, and well-being. I also work closely with and am advised by [Dr. Kristina Lerman](https://lermanlab.github.io/) and [Dr. H. Russell Bernard](https://hrussellbernard.com/).
 
 <span style="color:#B22222;"><strong>I am looking for **assistant professor / post-doc / research scientist positions**. Please feel free to reach out at bjiang14[AT]asu[DOT]edu</strong></span>
 
@@ -21,7 +21,7 @@ I am particularly interested in understanding and mitigating online harms, such 
 * **Public Health:** Studying the impact of online activities on offline health-related outcomes; Pandemic dynamics; Multimodal and multilingual public health data collection and analysis.
 
 # 📰 Recent News and Activities
-* **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**! [#1. Measuring and Detecting Harmful AI sycophancy (Preprint)](https://arxiv.org/pdf/2608.05624). #2 On Evaluating and Improving LLM-generated Scientific Concept Explanations (will be available soon)
+* **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**! [#1. Measuring and Detecting Harmful AI sycophancy (Preprint)](https://arxiv.org/pdf/2608.05624) [CACM news](https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/). #2 On Evaluating and Improving LLM-generated Scientific Concept Explanations (will be available soon)
 * **2026.11:** 🎉 Our paper on **"LLM for Chaotic Time Series Forecasting"** is accepted to **WSDM 2027 Main Track**! [preprint](https://arxiv.org/pdf/2608.29579)
 * **2026.11:** 🎉 Our tutorial on **"LLM-assisted Social Computing: Foundations, Methods, and Challenges"** is accepted to **WSDM 2027**! See you in Hong Kong! [link](https://www.wsdm-conference.org/2027/accepted-tutorials.html#tutorial-3)
 * **2026.10:** 🎉 Our tutorial on **"Data Evolution: Continuous Feedback for Recursive Self-Improving AI"** is accepted to **IEEE BigData 2026**! See you in Phoenix! [link](https://bigdataieee.org/BigData2026/program/tutorials/)
