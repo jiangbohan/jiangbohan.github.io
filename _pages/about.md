@@ -23,7 +23,7 @@ I am particularly interested in understanding and mitigating online harms (disin
 # 📰 Recent News and Activities
 * **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**!
     * "Measuring and Detecting Harmful AI sycophancy" [(Preprint)](https://arxiv.org/pdf/2608.05624), [CACM news](https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/).
-    * "On Evaluating and Improving LLM-generated Scientific Concept Explanations" (will be available soon).
+    * "On Evaluating and Improving LLM-generated Scientific Concept Explanations" [(Preprint)](https://arxiv.org/pdf/2508.03990).
 * **2026.12:** 🎉 Two papers have been accepted to **SIGKDD Explorations, December 2026 issue**!
     * "Beyond Existential Risk: Understanding Present Harms of AI Sycophancy, Manipulation, and Privacy Loss" (will be available soon).
     * "Large Language Models for Data Science: A Survey" [preprint](https://www.researchgate.net/profile/Song_Wang84/publication/392594876_Large_Language_Models_for_Data_Science_A_Survey/links/6849ecfdd0be921dfef6ed18/Large-Language-Models-for-Data-Science-A-Survey.pdf)
