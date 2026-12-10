@@ -21,7 +21,7 @@ repository               : "jiangbohan/jiangbohan.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "self.png"
+  avatar           : "self_big.png"
   name             : "Bohan Jiang"
   pronouns         : # example: "she/her"  
   bio              : "Postdoc at US NSF Center for APPEX,<br>School of Mathematical and Natural Sciences,<br>School of Computing and Augmented Intelligence,<br>ASU"
