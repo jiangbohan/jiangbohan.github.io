@@ -21,7 +21,7 @@ I am particularly interested in understanding and mitigating online harms (disin
 * **Public Health:** Studying the impact of online activities on offline health-related outcomes; Pandemic dynamics; Multimodal and multilingual public health data collection and analysis.
 
 # 📰 Recent News and Activities
-* **2026.12:** 🎉 One paper have been accepted to **ICLR 2027**!
+* **2026.12:** 🎉 One paper has been accepted to **ICLR 2027**!
 * **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**!
     * "Measuring and Detecting Harmful AI sycophancy" [(Preprint)](https://arxiv.org/pdf/2608.05624), [CACM news](https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/).
     * "On Evaluating and Improving LLM-generated Scientific Concept Explanations" [(Preprint)](https://arxiv.org/pdf/2508.03990).
