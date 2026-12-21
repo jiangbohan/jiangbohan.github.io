@@ -15,11 +15,15 @@ author_profile: true
 
 **Conference & Journal Papers**
 
+* Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective  
+  Chengshuai Zhao, Fan Zhang, Dawei Li, **Bohan Jiang**, Pingchuan Ma, Zhiyuan Yu, Zhen Tan, Huan Liu  
+  *ICLR 2027*
+
 * [Measuring and Detecting Harmful AI Sycophancy](https://arxiv.org/pdf/2608.05624)  
   **Bohan Jiang**\*, Dawei Li\*, Yasin Silva, Huan Liu  
   *The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track*
 
-* On Evaluating and Improving LLM-generated Scientific Concept Explanations  
+* [On Evaluating and Improving LLM-generated Scientific Concept Explanations](https://arxiv.org/pdf/2508.03990)  
   **Bohan Jiang**, Dawei Li, Chengshuai Zhao, Zhen Tan, Huan Liu  
   *The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), Main Technical Track*
 
@@ -145,10 +149,6 @@ author_profile: true
 * Research Migration: Field Transition and Evolving Research Trajectories Across 35 Years of arXiv  
   Hugh Amshen, **Bohan Jiang**, Huan Liu  
   *Under Submission*
-
-* Rethinking Anti-distillation of Large Language Models: An Unlearnable Examples Perspective  
-  Chengshuai Zhao, Fan Zhang, Dawei Li, **Bohan Jiang**, Pingchuan Ma, Zhiyuan Yu, Zhen Tan, Huan Liu  
-  *Under Submission* 
 
 * [TextCloak: Thwarting Unauthorized LLM Exploitation via RL-Driven Unlearnable Text](https://arxiv.org/pdf/2607.28862)  
   Chengshuai Zhao\*, Pingchuan Ma\*, Dawei Li, **Bohan Jiang**, Zhiyuan Yu, Zhen Tan, Huan Liu  
