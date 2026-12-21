@@ -7,20 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-# 😄 Hello!
+# Hello!
 I am a Postdoctoral Research Scholar in [US NSF Center for Analysis and Prediction of Pandemic Expansion (APPEX)](https://appex.org/), supervised by [Dr. K. Selcuk Candan](https://kscandan.site/) and [Dr. Nina H. Fefferman](https://feffermanlab.org/fefferman.html). I received my PhD in Computer Science from Arizona State University, advised by [Regents Professor Huan Liu](https://faculty.engineering.asu.edu/huanliu/). My research focuses on data mining, computational social science, AI, NLP, and public health.
 
 I am particularly interested in understanding and mitigating online harms (disinformation, echo chambers, conspiracies, etc.), and in leveraging and evaluating AI models for science, public health, and well-being. I also work closely with and am advised by [Dr. Kristina Lerman](https://lermanlab.github.io/) and [Dr. H. Russell Bernard](https://hrussellbernard.com/).
 
 <span style="color:#B22222;"><strong>I am looking for **assistant professor / post-doc / research scientist positions**. Please feel free to reach out at bjiang14[AT]asu[DOT]edu</strong></span>
 
-# 💡 Research Interests
+# Research Interests
 * **Data Mining:** Developing advanced algorithms to collect, analyze, and model big data, aiming to provide practical insights to real-world applications and decision making.
 * **AI for Good:** Advancing applied ML, AI, and Human-AI collaboration to solve real-world problems and promote well-being; AI for science, AI evaluation, Large Language Model applications.
 * **Computational Social Science:** Leveraging computational methods and statistical models to address social problems; Fact-checking; Disinformation detection; Social polarization; Crisis Classification.
 * **Public Health:** Studying the impact of online activities on offline health-related outcomes; Pandemic dynamics; Multimodal and multilingual public health data collection and analysis.
 
-# 📰 Recent News and Activities
+# Recent News and Activities
 * **2026.12:** 🎉 One paper has been accepted to **ICLR 2027**!
 * **2026.12:** 🎉 Two papers have been accepted to **AAAI 2027 Main Track**!
     * "Measuring and Detecting Harmful AI sycophancy" [(Preprint)](https://arxiv.org/pdf/2608.05624), [CACM news](https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots/).
