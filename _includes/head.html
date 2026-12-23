@@ -15,6 +15,60 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
+<script>
+  /* Day/night theme. Runs before the page paints so a dark visit never flashes white.
+     A saved choice wins; without one the page follows the OS setting.
+     The compress layout joins all lines, so use block comments and end every statement with a semicolon. */
+  (function () {
+    var root = document.documentElement;
+    var storageKey = 'theme';
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+    function savedTheme() {
+      try { return localStorage.getItem(storageKey); } catch (e) { return null; }
+    }
+
+    function systemTheme() {
+      return media && media.matches ? 'dark' : 'light';
+    }
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) { meta.setAttribute('content', theme === 'dark' ? '#232629' : '#ffffff'); }
+      var button = document.getElementById('theme-toggle');
+      if (button) {
+        var label = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+        button.setAttribute('aria-label', label);
+        button.setAttribute('title', label);
+      }
+    }
+
+    applyTheme(savedTheme() || systemTheme());
+
+    document.addEventListener('DOMContentLoaded', function () {
+      applyTheme(root.getAttribute('data-theme'));
+    });
+
+    document.addEventListener('click', function (event) {
+      var target = event.target;
+      var button = target && target.closest ? target.closest('#theme-toggle') : null;
+      if (!button) { return; }
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem(storageKey, next); } catch (e) {}
+      applyTheme(next);
+    });
+
+    if (media) {
+      var onSystemChange = function (event) {
+        if (!savedTheme()) { applyTheme(event.matches ? 'dark' : 'light'); }
+      };
+      if (media.addEventListener) { media.addEventListener('change', onSystemChange); }
+      else if (media.addListener) { media.addListener(onSystemChange); }
+    }
+  })();
+</script>
+
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 
