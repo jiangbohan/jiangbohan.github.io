@@ -8,9 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "BOHAN JIANG'S HOMEPAGE"
+title                    : "Main Page"
 title_separator          : "-"
-name                     : &name "Bohan Jiang"
+name                     : &name "Bohan Jiang (蒋博涵)"
 description              : &description "personal description"
 url                      : https://jiangbohan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
