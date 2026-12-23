@@ -10,7 +10,7 @@
 locale                   : "en-US"
 title                    : "Main Page"
 title_separator          : "-"
-name                     : &name "Bohan Jiang (蒋博涵)"
+name                     : &name "Bohan Jiang"
 description              : &description "personal description"
 url                      : https://jiangbohan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
